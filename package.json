@@ -1,0 +1,35 @@
+{
+  "name": "uni-app-doctor",
+  "version": "0.1.0",
+  "description": "A safe, read-only health checker for uni-app CLI and HBuilderX projects.",
+  "type": "module",
+  "bin": {
+    "uni-app-doctor": "./src/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "publication-guard-allowlist.json"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/cli.js && node --check src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "uni-app",
+    "hbuilderx",
+    "diagnostics",
+    "cli"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,8 @@
+{
+  "ignore": [
+    {
+      "rule": "absolute-user-path",
+      "path": "test/doctor.test.js"
+    }
+  ]
+}
